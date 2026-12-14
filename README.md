@@ -1,7 +1,8 @@
 ## Hi, I'm JoonYoung 👋
 
-**QA 테스터**로 일하고 있습니다. 웹·모바일 앱의 기능 테스트와 회귀 테스트를 하고, 지금은 팀에 **테스트 자동화**를 도입하고 있습니다.
-반복되는 일을 자동화하는 데 관심이 많고, 배운 것은 블로그에 기록합니다.
+**QA Engineer**를 목표로 하고 있습니다.
+지금은 QA 테스터로 웹·모바일 앱의 기능 테스트와 회귀 테스트를 하면서, 팀에 **테스트 자동화**를 도입하고 있습니다.
+테스트를 "하는 것"을 넘어 **품질을 지키는 구조와 자동화를 만드는 일**에 관심이 많고, 배운 것은 블로그에 기록합니다.
 
 - 📝 Blog: [judeinit.github.io](https://judeinit.github.io)
 - 💼 LinkedIn: [linkedin.com/in/judeinit](https://www.linkedin.com/in/judeinit)
