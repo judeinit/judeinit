@@ -26,6 +26,6 @@
 
 | 저장소 | 설명 |
 |---|---|
-| [qa-automation-project](https://github.com/judeinit/qa-automation-project) | Selenium·Pytest 웹 자동화(POM), Postman API 테스트, GitHub Actions CI |
+| [qa-automation-project](https://github.com/judeinit/qa-automation-project) | Selenium UI·requests API 자동화 테스트(POM), 스모크/회귀로 나눈 GitHub Actions CI |
 | [qa-study](https://github.com/judeinit/qa-study) | QA·테스트 자동화 공부하며 직접 따라 해 본 코딩 실습 |
 | [judeinit.github.io](https://github.com/judeinit/judeinit.github.io) | QA와 자동화를 기록하는 블로그 (Jekyll + Chirpy) |
