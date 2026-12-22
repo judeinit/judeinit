@@ -1,8 +1,6 @@
 ## Hi, I'm JoonYoung 👋
 
-**QA Engineer**를 목표로 하고 있습니다.
-지금은 QA 테스터로 웹·모바일 앱의 기능 테스트와 회귀 테스트를 하면서, 팀에 **테스트 자동화**를 도입하고 있습니다.
-테스트를 "하는 것"을 넘어 **품질을 지키는 구조와 자동화를 만드는 일**에 관심이 많고, 배운 것은 블로그에 기록합니다.
+**QA Engineer**
 
 - 📝 Blog: [judeinit.github.io](https://judeinit.github.io)
 - 💼 LinkedIn: [linkedin.com/in/judeinit](https://www.linkedin.com/in/judeinit)
@@ -16,13 +14,13 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### 📱 App Development (이전 경험)
+### 📱 App Development
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 📌 대표 저장소
+### 📌 저장소
 
 | 저장소 | 설명 |
 |---|---|
