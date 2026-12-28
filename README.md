@@ -8,7 +8,7 @@
 
 - [**qa-automation-project**](https://github.com/judeinit/qa-automation-project) : UI·API 자동화 테스트 43개, 매일 자동 실행
 - [**qa-study**](https://github.com/judeinit/qa-study) : 테스트 자동화
-- [**judeinit.github.io**](https://github.com/judeinit/judeinit.github.io) : QA와 자동화를 기록하는 블로그
+- [**judeinit.github.io**](https://judeinit.github.io) : QA와 자동화를 기록하는 블로그
 
 ### 기술
 
